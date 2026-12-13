@@ -1,13 +1,20 @@
 #EXTM3U
-#EXTINF:-1 group-title="Canais | Variedades" tvg-logo="http://cansadodecomprar.me/static/logos/canais/a%26e.png",A&E 4K
-http://cansadodecomprar.me:80/Cafu7270/02122025Ba/90647.ts
-#EXTINF:-1 group-title="Canais | Variedades" tvg-logo="http://cansadodecomprar.me/static/logos/canais/a%26e.png",A&E FHD
-http://cansadodecomprar.me:80/Cafu7270/02122025Ba/71760.ts
-#EXTINF:-1 group-title="Canais | Variedades" tvg-logo="http://cansadodecomprar.me/static/logos/canais/a%26e.png",A&E FHD [H265]
-http://cansadodecomprar.me:80/Cafu7270/02122025Ba/71761.ts
+
 #EXTINF:-1 group-title="Canais | Variedades" tvg-logo="http://cansadodecomprar.me/static/logos/canais/a%26e.png",A&E HD
 http://cansadodecomprar.me:80/Cafu7270/02122025Ba/71762.ts
 #EXTINF:-1 group-title="Canais | Variedades" tvg-logo="http://cansadodecomprar.me/static/logos/canais/a%26e.png",A&E SD
 http://cansadodecomprar.me:80/Cafu7270/02122025Ba/71763.ts
-#EXTINF:-1 group-title="Canais | Abertos" tvg-logo="http://www.acstatic.co/logos/canais/agromais.png",AgroMais 4K
-http://cansadodecomprar.me:80/Cafu7270/02122025Ba/103532.ts
+EXTINF:-1 group-title="Culture",TVE RS (1080p)
+https://streaming.procergs.com.br:8443/tve/stve/playlist.m3u8
+#EXTINF:-1 group-title="Culture",Unisul TV (720p)
+https://sitetv.brasilstream.com.br/hls/sitetv/index.m3u8?token=
+#EXTINF:-1 group-title="Documentary",Detetives Medicos
+https://jmp2.uk/plu-638df93ae2f2a3000737c168.m3u8
+#EXTINF:-1 group-title="Documentary",History (Brazil) (720p)
+http://45.177.114.114/HISTORY/index.m3u8
+#EXTINF:-1 group-title="Documentary",History 2 Latin America Brazil (720p)
+http://45.177.114.114/HISTORY_2/index.m3u8
+#EXTINF:-1 group-title="Documentary",Pluto TV Aliens
+https://jmp2.uk/plu-6806d65e84f24b70109485fa.m3u8
+#EXTINF:-1 group-title="Documentary",Pluto TV Animais
+https://jmp2.uk/plu-6474aa984cfc2c0008883a92.m3u8
