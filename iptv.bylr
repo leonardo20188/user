@@ -1,4 +1,14 @@
 #EXTM3U
+
+#EXTINF:-1 group-title="Canais Abertos" tvg-logo="https://logocanais.pics/imagens/band.png",milan
+https://smd.sportplayer.io/embed.php/?match_id=46939358&sk=1c9ac01&type=s&referer=googstreams.com&ip=2804:2f4:200:5cfc:9007:70c1:401d:275a&hash=a5ebb9a1846c949ed3236c274a35fd52
+
+#EXTINF:-1 group-title="Canais Abertos" tvg-logo="https://logocanais.pics/imagens/band.png",teste2
+https://smd.sportplayer.io/embed.php/?match_id=46940068&sk=1c9ac01&type=s&referer=googstreams.com&ip=2804:2f4:200:5cfc:9007:70c1:401d:275a&hash=d84ae0d68a101abeae9c6bfd9f0caf09
+
+#EXTINF:-1 group-title="Canais Abertos" tvg-logo="https://logocanais.pics/imagens/band.png",milan ao vivo
+https://www.starstv.co/livetv/14/fcfcfc/fcfcfc/20745260/exi_lukx/360f8505fe3d1bdc2244c84850e2069c/ea726829752d2815e84bfdb899184262/177.12.98.147/1797700130?=&fs=1&compact&590f53e8699817c6fa498cc11a4cbe63
+
 #EXTINF:-1 group-title="Canais | LR" tvg-logo="",A&E
 https://rdcanais.cc/ae
 
